@@ -1,0 +1,26 @@
+name: HubLocation
+version: '${version}'
+
+main: com.moondust.hubLocation.HubLocation
+api-version: '1.21'
+
+commands:
+  hub:
+    description: Teleport to the hub spawnpoint.
+    usage: /hub
+  lobby:
+    description: Teleport to the hub spawnpoint.
+    usage: /lobby
+  sethub:
+    description: Set the hub spawnpoint to your current location.
+    usage: /sethub
+    permission: hublocation.admin
+  sethubmessage:
+    description: Set the message shown after hub teleports.
+    usage: /sethubmessage <message|clear>
+    permission: hublocation.admin
+
+permissions:
+  hublocation.admin:
+    description: Allows setting the hub spawnpoint and teleport message.
+    default: op
